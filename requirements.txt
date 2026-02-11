@@ -1,0 +1,4 @@
+# hs_mapper requirements
+# Standard library only for core engine (csv, json, re, pathlib)
+# Optional: colorama for coloured CLI output
+colorama>=0.4.6

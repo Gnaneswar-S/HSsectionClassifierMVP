@@ -1,0 +1,155 @@
+keyword,canonical_token,hs_section,hs_chapter,weight,is_override
+turmeric,turmeric,II,09,0.95,no
+haldi,turmeric,II,09,0.95,no
+cumin,cumin,II,09,0.93,no
+jeera,cumin,II,09,0.93,no
+chili,chili,II,09,0.92,no
+mirch,chili,II,09,0.92,no
+red chili,chili,II,09,0.92,no
+green chili,chili,II,09,0.92,no
+ginger,ginger,II,09,0.93,no
+adrak,ginger,II,09,0.93,no
+garlic,garlic,II,07,0.92,no
+lehsun,garlic,II,07,0.92,no
+pepper,pepper,II,09,0.92,no
+kali mirch,pepper,II,09,0.92,no
+cardamom,cardamom,II,09,0.95,no
+elaichi,cardamom,II,09,0.95,no
+coriander,coriander,II,09,0.91,no
+dhania,coriander,II,09,0.91,no
+fennel,fennel,II,09,0.90,no
+saunf,fennel,II,09,0.90,no
+mustard,mustard,II,12,0.88,no
+sarson,mustard,II,12,0.88,no
+fenugreek,fenugreek,II,09,0.90,no
+methi,fenugreek,II,09,0.90,no
+ajwain,ajwain,II,09,0.92,no
+hing,asafoetida,II,09,0.92,no
+asafoetida,asafoetida,II,09,0.92,no
+rice,rice,II,10,0.90,no
+basmati,basmati,II,10,0.97,no
+dal,dal,II,07,0.90,no
+lentil,lentil,II,07,0.90,no
+masoor,masoor,II,07,0.90,no
+chana,chana,II,07,0.90,no
+moong,moong,II,07,0.90,no
+urad,urad,II,07,0.90,no
+tea,tea,II,09,0.92,no
+coffee,coffee,II,09,0.92,no
+onion,onion,II,07,0.90,no
+potato,potato,II,07,0.90,no
+tomato,tomato,II,07,0.90,no
+organic,organic,II,09,0.45,no
+dried,dried,II,09,0.35,no
+fresh,fresh,II,07,0.30,no
+roasted,roasted,II,09,0.35,no
+powder,powder,II,09,0.40,no
+paste,paste,II,09,0.38,no
+whole spice,whole_spice,II,09,0.42,no
+ground,ground,II,09,0.35,no
+moisture,moisture,II,09,0.32,no
+spice blend,spice_blend,II,09,0.95,yes
+pickle,pickle,II,07,0.96,yes
+ready to eat,ready_to_eat,II,09,0.94,yes
+murabba,murabba,II,07,0.95,yes
+chutney,chutney,II,09,0.95,yes
+cotton,cotton,XI,52,0.95,no
+silk,silk,XI,50,0.95,no
+wool,wool,XI,51,0.95,no
+polyester,polyester,XI,54,0.93,no
+nylon,nylon,XI,54,0.93,no
+linen,linen,XI,53,0.93,no
+jute,jute,XI,53,0.95,no
+hemp,hemp,XI,53,0.93,no
+viscose,viscose,XI,55,0.92,no
+modal,modal,XI,55,0.92,no
+khadi,khadi,XI,52,0.98,no
+handloom,handloom,XI,52,0.97,no
+fabric,fabric,XI,52,0.75,no
+yarn,yarn,XI,52,0.80,no
+thread,thread,XI,54,0.78,no
+garment,garment,XI,61,0.85,no
+apparel,apparel,XI,61,0.85,no
+knitted,knitted,XI,61,0.82,no
+woven,woven,XI,52,0.80,no
+fleece,fleece,XI,60,0.85,no
+saree,saree,XI,52,0.97,no
+dupatta,dupatta,XI,62,0.97,no
+kurta,kurta,XI,61,0.97,no
+dhoti,dhoti,XI,62,0.97,no
+blanket,blanket,XI,63,0.90,no
+carpet,carpet,XI,57,0.92,no
+towel,towel,XI,63,0.90,no
+dyed,dyed,XI,52,0.55,no
+printed,printed,XI,52,0.52,no
+embroidered,embroidered,XI,52,0.58,no
+bleached,bleached,XI,52,0.50,no
+gsm,gsm,XI,52,0.45,no
+thread count,thread_count,XI,52,0.48,no
+blend,blend,XI,52,0.95,yes
+mixed fiber,mixed_fiber,XI,52,0.94,yes
+pharmaceutical,pharmaceutical,VI,30,0.95,no
+bulk drug,bulk_drug,VI,30,0.97,yes
+api,api,VI,29,0.97,yes
+active ingredient,active_ingredient,VI,29,0.97,yes
+curcumin,curcumin,VI,29,0.82,no
+extract,extract,VI,29,0.96,yes
+pesticide,pesticide,VI,38,0.95,no
+fertilizer,fertilizer,VI,31,0.95,no
+urea,urea,VI,31,0.93,no
+ammonia,ammonia,VI,28,0.93,no
+sulphuric acid,sulphuric_acid,VI,28,0.95,no
+hydrochloric,hydrochloric,VI,28,0.95,no
+solvent,solvent,VI,29,0.88,no
+acid,acid,VI,28,0.75,no
+pigment,pigment,VI,32,0.90,no
+dye,dye,VI,32,0.88,no
+purity,purity,VI,29,0.42,no
+concentration,concentration,VI,29,0.40,no
+synthesis,synthesis,VI,29,0.45,no
+compound,compound,VI,29,0.42,no
+reagent,reagent,VI,28,0.88,no
+catalyst,catalyst,VI,38,0.88,no
+polymer,polymer,VI,39,0.90,no
+resin,resin,VI,39,0.88,no
+phosphate,phosphate,VI,31,0.90,no
+nitrate,nitrate,VI,31,0.90,no
+mg per ml,mg_per_ml,VI,30,0.45,no
+bp grade,bp_grade,VI,30,0.50,no
+usp grade,usp_grade,VI,30,0.50,no
+iron,iron,XV,72,0.92,no
+steel,steel,XV,72,0.95,no
+stainless,stainless,XV,73,0.93,no
+stainless steel,stainless_steel,XV,73,0.96,no
+ss304,ss304,XV,72,0.98,no
+ss316,ss316,XV,72,0.98,no
+ms coil,ms_coil,XV,72,0.97,no
+mild steel,mild_steel,XV,72,0.96,no
+aluminum,aluminum,XV,76,0.94,no
+aluminium,aluminium,XV,76,0.94,no
+copper,copper,XV,74,0.95,no
+zinc,zinc,XV,79,0.94,no
+nickel,nickel,XV,75,0.94,no
+tin,tin,XV,80,0.93,no
+lead,lead,XV,78,0.93,no
+coil,coil,XV,72,0.80,no
+rod,rod,XV,72,0.78,no
+sheet,sheet,XV,72,0.78,no
+pipe,pipe,XV,73,0.80,no
+tube,tube,XV,73,0.80,no
+wire,wire,XV,74,0.78,no
+scrap,scrap,XV,72,0.85,no
+ingot,ingot,XV,72,0.85,no
+galvanized,galvanized,XV,72,0.90,no
+annealed,annealed,XV,72,0.88,no
+tempered,tempered,XV,72,0.86,no
+cold rolled,cold_rolled,XV,72,0.90,no
+hot rolled,hot_rolled,XV,72,0.90,no
+alloy,alloy,XV,72,0.85,no
+thickness,thickness,XV,72,0.38,no
+gauge,gauge,XV,72,0.36,no
+hardness,hardness,XV,72,0.35,no
+curcumin extract,curcumin_extract,VI,29,0.99,yes
+curcumin api,curcumin_api,VI,29,0.99,yes
+standardized curcumin,standardized_curcumin,VI,29,0.99,yes
+95% curcumin,high_purity_curcumin,VI,29,0.99,yes

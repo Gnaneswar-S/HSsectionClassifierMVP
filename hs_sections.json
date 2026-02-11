@@ -1,0 +1,123 @@
+{
+  "II": {
+    "name": "Vegetable Products",
+    "chapters": ["06", "07", "08", "09", "10", "11", "12", "13", "14"],
+    "chapter_names": {
+      "06": "Live plants and floricultural products",
+      "07": "Edible vegetables and roots/tubers",
+      "08": "Edible fruits and nuts",
+      "09": "Coffee, tea, spices",
+      "10": "Cereals",
+      "11": "Products of milling industry",
+      "12": "Oil seeds and misc grains",
+      "13": "Lac, gums, resins",
+      "14": "Vegetable plaiting materials"
+    },
+    "gst_default": 5,
+    "common_codes": {
+      "turmeric_whole": "0910.30.10",
+      "turmeric_powder": "0910.30.20",
+      "basmati_rice": "1006.10.10",
+      "cumin_seed": "0909.21.00",
+      "chili_dried": "0904.21.10",
+      "ginger_fresh": "0910.11.10",
+      "cardamom": "0908.31.00",
+      "coriander_seed": "0909.21.00",
+      "pickle": "2001.90.40",
+      "chutney": "2103.90.30"
+    }
+  },
+  "XI": {
+    "name": "Textiles and Textile Articles",
+    "chapters": ["50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63"],
+    "chapter_names": {
+      "50": "Silk",
+      "51": "Wool and fine/coarse animal hair",
+      "52": "Cotton",
+      "53": "Other vegetable textile fibres",
+      "54": "Man-made filaments",
+      "55": "Man-made staple fibres",
+      "56": "Wadding, felt, nonwovens",
+      "57": "Carpets and floor coverings",
+      "58": "Special woven fabrics",
+      "59": "Impregnated/coated textile fabrics",
+      "60": "Knitted/crocheted fabrics",
+      "61": "Knitted/crocheted apparel",
+      "62": "Woven apparel",
+      "63": "Other made-up textile articles"
+    },
+    "gst_default": 5,
+    "common_codes": {
+      "cotton_fabric_woven": "5208.19.00",
+      "handloom_cotton": "5208.11.00",
+      "silk_fabric": "5007.20.00",
+      "khadi_cotton": "5208.12.00",
+      "saree_cotton": "5208.21.00",
+      "polyester_fabric": "5407.52.00",
+      "knitted_fabric": "6006.22.00",
+      "carpet_hand_knotted": "5701.10.10",
+      "garment_knitted": "6109.10.00",
+      "towel": "6302.60.00"
+    }
+  },
+  "VI": {
+    "name": "Chemical and Allied Products",
+    "chapters": ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
+    "chapter_names": {
+      "28": "Inorganic chemicals",
+      "29": "Organic chemicals",
+      "30": "Pharmaceutical products",
+      "31": "Fertilisers",
+      "32": "Tanning/dyeing extracts, pigments",
+      "33": "Essential oils, perfumery",
+      "34": "Soap, wax, cleaning preparations",
+      "35": "Albuminoidal substances, enzymes",
+      "36": "Explosives, fireworks",
+      "37": "Photographic goods",
+      "38": "Miscellaneous chemical products"
+    },
+    "gst_default": 12,
+    "common_codes": {
+      "curcumin_api": "2936.90.90",
+      "bulk_drug_api": "2941.90.00",
+      "urea_fertilizer": "3102.10.00",
+      "sulphuric_acid": "2807.00.10",
+      "hydrochloric_acid": "2806.10.10",
+      "pigment_organic": "3204.17.00",
+      "pesticide": "3808.91.10",
+      "pharmaceutical_tablet": "3004.90.11",
+      "essential_oil": "3301.29.00",
+      "resin_polymer": "3907.91.00"
+    }
+  },
+  "XV": {
+    "name": "Base Metals and Articles",
+    "chapters": ["72", "73", "74", "75", "76", "77", "78", "79", "80", "81", "82", "83"],
+    "chapter_names": {
+      "72": "Iron and steel",
+      "73": "Articles of iron or steel",
+      "74": "Copper and articles",
+      "75": "Nickel and articles",
+      "76": "Aluminium and articles",
+      "78": "Lead and articles",
+      "79": "Zinc and articles",
+      "80": "Tin and articles",
+      "81": "Other base metals",
+      "82": "Tools, implements, cutlery",
+      "83": "Miscellaneous articles of base metal"
+    },
+    "gst_default": 5,
+    "common_codes": {
+      "ms_coil_cold_rolled": "7209.16.00",
+      "ms_coil_hot_rolled": "7208.36.00",
+      "stainless_sheet": "7219.31.00",
+      "ss304_coil": "7219.21.00",
+      "ss316_coil": "7219.21.00",
+      "steel_rod": "7213.10.00",
+      "steel_pipe": "7304.19.10",
+      "aluminum_sheet": "7606.11.00",
+      "copper_wire": "7408.11.10",
+      "scrap_iron": "7204.10.00"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+input,expected_section,notes
+Organic turmeric powder 8% moisture,II,standard spice
+Handloom cotton fabric 200 gsm,XI,handloom override
+Cold rolled MS coil 1.2mm thickness,XV,metal with dimension
+Turmeric extract 95% curcumin API,VI,override: curcumin+api should beat II
+Basmati rice long grain 1121 variety,II,premium rice
+Polyester dyed fabric 130 gsm,XI,synthetic textile
+SS316 stainless steel sheet 3mm,XV,specific grade
+Bulk drug pharmaceutical active ingredient ibuprofen,VI,bulk_drug override
+Khadi cotton saree handwoven,XI,multiple textile signals
+Cumin seeds whole organic,II,standard spice
+Garment knitted cotton t-shirt 180 gsm,XI,finished garment
+Iron scrap HMS 1 and 2,XV,metal scrap
+Fennel seeds dried export quality,II,standard spice
+Polyester nylon blend fabric woven,XI,blend override
+Urea fertilizer prilled 46% nitrogen,VI,fertilizer chemical
+Aluminium sheet 2mm alloy 6061,XV,specific alloy
+Cardamom green whole bold 8mm,II,premium spice
+Cotton yarn 40s combed ring spun,XI,processed textile
+Sulphuric acid 98% concentration technical grade,VI,inorganic chemical
+Galvanized iron wire 2.5mm coil,XV,metal wire
+Dried red chili byadagi variety stemless,II,specific chili variety
+Silk fabric dupion 44 inch woven,XI,specific silk
+Curcumin 95% extract standardized,VI,override extract
+Cold rolled steel coil CRCA 0.8mm,XV,standard metal
+Organic cumin powder ground,II,processed spice
+Knitted polyester fleece fabric 280 gsm,XI,synthetic knit
+Phosphate fertilizer DAP 18-46-00,VI,fertilizer
+Copper tube refrigeration grade 1/4 inch,XV,specific metal product
+Ginger paste organic 1kg,II,processed vegetable
+Wool fabric worsted 300 gsm,XI,premium textile
+Pesticide cypermethrin 25 EC formulation,VI,chemical pesticide
+MS pipe ERW 48.3mm OD 3.25mm thick,XV,steel pipe
+Haldi powder bright yellow 3% curcumin,II,standard spice (note: low curcumin should stay II)
+Embroidered silk dupatta handwork,XI,luxury textile
+Organic pigment yellow 74 printing grade,VI,organic pigment
+Stainless steel SS304 coil 1.5mm 2B finish,XV,premium grade
+Mustard seeds black 99% purity,II,oilseed
+Handloom linen fabric natural undyed,XI,natural textile
+Ammonia solution 25% technical grade,VI,inorganic chemical
+Zinc ingot SHG 99.995% purity,XV,pure metal
+Coriander seed whole machine cleaned,II,standard spice
+Cotton denim fabric 10 oz woven,XI,cotton textile
+Curcumin extract 20% standardized herbal supplement,VI,override extract
+Aluminium extrusion section 6063 T5,XV,aluminium product
+Green cardamom ground powder 100g,II,processed spice
+Polyester saree printed 5.5m,XI,synthetic saree
+Hydrochloric acid 33% industrial grade,VI,acid
+Hot rolled steel coil HRC 5.5mm IS2062,XV,standard HR coil
+Turmeric whole finger Salem variety,II,raw spice
+Spice blend masala mix ready to cook,II,override: ready_to_eat / spice_blend
